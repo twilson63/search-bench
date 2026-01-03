@@ -1,0 +1,142 @@
+{
+  "name": "obscure",
+  "description": "Obscure and long-tail queries testing depth of search coverage",
+  "version": "1.0",
+  "challenges": [
+    {
+      "id": "obs-easy-001",
+      "query": "Centralia Pennsylvania underground coal fire status",
+      "category": "obscure",
+      "difficulty": "easy",
+      "intent": "Unique, well-documented phenomenon",
+      "tags": ["geography", "fire", "pennsylvania"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-easy-002",
+      "query": "Voynich manuscript theories",
+      "category": "obscure",
+      "difficulty": "easy",
+      "intent": "Famous unsolved mystery with established coverage",
+      "tags": ["history", "mystery", "manuscript"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-easy-003",
+      "query": "Island of the Dolls Mexico",
+      "category": "obscure",
+      "difficulty": "easy",
+      "intent": "Unusual tourist destination",
+      "tags": ["travel", "mexico", "oddities"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-easy-004",
+      "query": "Winchester Mystery House architecture",
+      "category": "obscure",
+      "difficulty": "easy",
+      "intent": "Famous architectural oddity",
+      "tags": ["architecture", "history"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-med-001",
+      "query": "Kowloon Walled City population density per square meter",
+      "category": "obscure",
+      "difficulty": "medium",
+      "intent": "Historical data with varying sources",
+      "tags": ["history", "hong-kong", "urban"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-med-002",
+      "query": "Taured mystery 1954 airport incident",
+      "category": "obscure",
+      "difficulty": "medium",
+      "intent": "Urban legend with disputed facts",
+      "tags": ["mystery", "urban-legend"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-med-003",
+      "query": "Phaistos Disc decipherment attempts",
+      "category": "obscure",
+      "difficulty": "medium",
+      "intent": "Academic archaeological mystery",
+      "tags": ["archaeology", "linguistics"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-med-004",
+      "query": "UVB-76 Russian numbers station purpose",
+      "category": "obscure",
+      "difficulty": "medium",
+      "intent": "Cold War mystery with ongoing speculation",
+      "tags": ["radio", "russia", "mystery"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-med-005",
+      "query": "Antikythera mechanism gear ratios",
+      "category": "obscure",
+      "difficulty": "medium",
+      "intent": "Ancient technology technical details",
+      "tags": ["archaeology", "technology", "ancient"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-hard-001",
+      "query": "Plan 9 from Bell Labs rio window system mouse chords",
+      "category": "obscure",
+      "difficulty": "hard",
+      "intent": "Extremely niche operating system UI details",
+      "tags": ["os", "plan9", "niche"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-hard-002",
+      "query": "Turritopsis dohrnii biological immortality mechanism",
+      "category": "obscure",
+      "difficulty": "hard",
+      "intent": "Specific scientific mechanism of obscure organism",
+      "tags": ["biology", "jellyfish", "science"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-hard-003",
+      "query": "Klerksdorp spheres origin theories debunked",
+      "category": "obscure",
+      "difficulty": "hard",
+      "intent": "Fringe archaeology with scientific debunking",
+      "tags": ["archaeology", "pseudoscience"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-hard-004",
+      "query": "Bloop sound NOAA original recording frequency analysis",
+      "category": "obscure",
+      "difficulty": "hard",
+      "intent": "Technical details of famous audio anomaly",
+      "tags": ["oceanography", "audio", "mystery"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-hard-005",
+      "query": "Cicada 3301 liber primus pages decoded",
+      "category": "obscure",
+      "difficulty": "hard",
+      "intent": "Internet mystery with partial solutions",
+      "tags": ["internet", "puzzle", "cryptography"],
+      "time_sensitive": false
+    },
+    {
+      "id": "obs-hard-006",
+      "query": "Byzantine fault tolerance practical BFT algorithm comparison",
+      "category": "obscure",
+      "difficulty": "hard",
+      "intent": "Academic distributed systems deep dive",
+      "tags": ["distributed-systems", "algorithms", "consensus"],
+      "time_sensitive": false
+    }
+  ]
+}

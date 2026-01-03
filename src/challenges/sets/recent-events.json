@@ -1,0 +1,169 @@
+{
+  "name": "recent-events",
+  "description": "Current events and news queries requiring up-to-date information",
+  "version": "1.0",
+  "challenges": [
+    {
+      "id": "news-easy-001",
+      "query": "AAPL stock price today",
+      "category": "recent-events",
+      "difficulty": "easy",
+      "intent": "Real-time stock data lookup",
+      "tags": ["stocks", "finance", "apple"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-easy-002",
+      "query": "Current weather in New York City",
+      "category": "recent-events",
+      "difficulty": "easy",
+      "intent": "Real-time weather information",
+      "tags": ["weather", "cities"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-easy-003",
+      "query": "Who is the current CEO of OpenAI?",
+      "category": "recent-events",
+      "difficulty": "easy",
+      "intent": "Current leadership lookup",
+      "tags": ["tech", "leadership", "ai"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-easy-004",
+      "query": "Bitcoin price USD",
+      "category": "recent-events",
+      "difficulty": "easy",
+      "intent": "Cryptocurrency price lookup",
+      "tags": ["crypto", "finance"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-easy-005",
+      "query": "Latest iPhone model name",
+      "category": "recent-events",
+      "difficulty": "easy",
+      "intent": "Current product information",
+      "tags": ["tech", "apple", "products"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-med-001",
+      "query": "Tesla Q4 2024 earnings results",
+      "category": "recent-events",
+      "difficulty": "medium",
+      "intent": "Specific quarterly financial data",
+      "tags": ["finance", "earnings", "tesla"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-med-002",
+      "query": "SpaceX Starship latest launch update",
+      "category": "recent-events",
+      "difficulty": "medium",
+      "intent": "Latest news on specific technology",
+      "tags": ["space", "spacex", "launches"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-med-003",
+      "query": "EU AI Act implementation timeline",
+      "category": "recent-events",
+      "difficulty": "medium",
+      "intent": "Regulatory timeline information",
+      "tags": ["regulation", "ai", "eu"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-med-004",
+      "query": "Federal Reserve interest rate decision December 2024",
+      "category": "recent-events",
+      "difficulty": "medium",
+      "intent": "Specific monetary policy decision",
+      "tags": ["finance", "fed", "interest-rates"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-med-005",
+      "query": "2024 Nobel Prize in Physics winners",
+      "category": "recent-events",
+      "difficulty": "medium",
+      "intent": "Annual award recipient information",
+      "tags": ["nobel", "science", "awards"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-med-006",
+      "query": "Latest developments in Ukraine conflict",
+      "category": "recent-events",
+      "difficulty": "medium",
+      "intent": "Current geopolitical situation",
+      "tags": ["geopolitics", "war", "ukraine"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-med-007",
+      "query": "California wildfires current status",
+      "category": "recent-events",
+      "difficulty": "medium",
+      "intent": "Ongoing natural disaster update",
+      "tags": ["disaster", "california", "wildfires"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-hard-001",
+      "query": "OpenAI o3 model benchmarks comparison vs Claude and Gemini",
+      "category": "recent-events",
+      "difficulty": "hard",
+      "intent": "Multi-source technical comparison of recent releases",
+      "tags": ["ai", "benchmarks", "llm"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-hard-002",
+      "query": "What countries have banned or restricted TikTok and why?",
+      "category": "recent-events",
+      "difficulty": "hard",
+      "intent": "Comprehensive policy summary across multiple nations",
+      "tags": ["tech", "policy", "tiktok"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-hard-003",
+      "query": "Major tech layoffs 2024 summary by company and headcount",
+      "category": "recent-events",
+      "difficulty": "hard",
+      "intent": "Aggregated data across multiple companies",
+      "tags": ["tech", "layoffs", "jobs"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-hard-004",
+      "query": "Climate change legislation passed globally in 2024",
+      "category": "recent-events",
+      "difficulty": "hard",
+      "intent": "Global policy summary requiring multi-source synthesis",
+      "tags": ["climate", "policy", "legislation"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-hard-005",
+      "query": "AI chip export restrictions US China latest updates",
+      "category": "recent-events",
+      "difficulty": "hard",
+      "intent": "Complex trade policy with recent changes",
+      "tags": ["trade", "chips", "ai", "china"],
+      "time_sensitive": true
+    },
+    {
+      "id": "news-hard-006",
+      "query": "Comparison of 2024 election results in major democracies",
+      "category": "recent-events",
+      "difficulty": "hard",
+      "intent": "Multi-country political analysis",
+      "tags": ["politics", "elections", "democracy"],
+      "time_sensitive": true
+    }
+  ]
+}

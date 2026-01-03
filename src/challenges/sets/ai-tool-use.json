@@ -1,0 +1,187 @@
+{
+  "name": "ai-tool-use",
+  "description": "Queries designed to test search results usability for AI agents and LLMs",
+  "version": "1.0",
+  "challenges": [
+    {
+      "id": "ait-easy-001",
+      "query": "OpenAI GPT-4 API pricing per million tokens 2024",
+      "category": "ai-tool-use",
+      "difficulty": "easy",
+      "intent": "Agent estimating cost for a user's project",
+      "tags": ["pricing", "api", "llm"],
+      "time_sensitive": true
+    },
+    {
+      "id": "ait-easy-002",
+      "query": "Anthropic Claude API rate limits",
+      "category": "ai-tool-use",
+      "difficulty": "easy",
+      "intent": "Agent checking if request volume is allowed",
+      "tags": ["api", "limits", "anthropic"],
+      "time_sensitive": true
+    },
+    {
+      "id": "ait-easy-003",
+      "query": "Python requests library POST example with headers",
+      "category": "ai-tool-use",
+      "difficulty": "easy",
+      "intent": "Agent writing code for user",
+      "tags": ["python", "http", "code"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-easy-004",
+      "query": "Stripe API create payment intent example",
+      "category": "ai-tool-use",
+      "difficulty": "easy",
+      "intent": "Agent implementing payment flow",
+      "tags": ["stripe", "api", "payments"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-easy-005",
+      "query": "AWS S3 bucket policy for public read access",
+      "category": "ai-tool-use",
+      "difficulty": "easy",
+      "intent": "Agent configuring cloud resources",
+      "tags": ["aws", "s3", "security"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-easy-006",
+      "query": "npm package for parsing CSV files",
+      "category": "ai-tool-use",
+      "difficulty": "easy",
+      "intent": "Agent recommending dependencies",
+      "tags": ["npm", "packages", "csv"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-med-001",
+      "query": "Google Calendar API OAuth scopes for creating events",
+      "category": "ai-tool-use",
+      "difficulty": "medium",
+      "intent": "Agent setting up OAuth correctly",
+      "tags": ["google", "oauth", "calendar"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-med-002",
+      "query": "Vercel AI SDK streaming response example Next.js",
+      "category": "ai-tool-use",
+      "difficulty": "medium",
+      "intent": "Agent implementing AI features",
+      "tags": ["vercel", "ai", "streaming"],
+      "time_sensitive": true
+    },
+    {
+      "id": "ait-med-003",
+      "query": "PostgreSQL full text search with ranking example",
+      "category": "ai-tool-use",
+      "difficulty": "medium",
+      "intent": "Agent implementing search functionality",
+      "tags": ["postgresql", "search", "database"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-med-004",
+      "query": "GitHub Actions workflow for Node.js CI/CD",
+      "category": "ai-tool-use",
+      "difficulty": "medium",
+      "intent": "Agent setting up deployment pipeline",
+      "tags": ["github", "ci", "devops"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-med-005",
+      "query": "Tailwind CSS dark mode toggle implementation",
+      "category": "ai-tool-use",
+      "difficulty": "medium",
+      "intent": "Agent implementing UI feature",
+      "tags": ["tailwind", "css", "darkmode"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-med-006",
+      "query": "Redis pub/sub vs streams comparison for real-time",
+      "category": "ai-tool-use",
+      "difficulty": "medium",
+      "intent": "Agent choosing architecture pattern",
+      "tags": ["redis", "architecture", "realtime"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-med-007",
+      "query": "OpenTelemetry setup for Node.js Express application",
+      "category": "ai-tool-use",
+      "difficulty": "medium",
+      "intent": "Agent implementing observability",
+      "tags": ["observability", "otel", "node"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-hard-001",
+      "query": "cheapest LLM API for high-volume embeddings 2024",
+      "category": "ai-tool-use",
+      "difficulty": "hard",
+      "intent": "Agent comparing multiple providers for cost optimization",
+      "tags": ["llm", "embeddings", "pricing"],
+      "time_sensitive": true
+    },
+    {
+      "id": "ait-hard-002",
+      "query": "Langchain vs LlamaIndex vs Haystack comparison for RAG",
+      "category": "ai-tool-use",
+      "difficulty": "hard",
+      "intent": "Agent recommending framework for AI pipeline",
+      "tags": ["langchain", "rag", "frameworks"],
+      "time_sensitive": true
+    },
+    {
+      "id": "ait-hard-003",
+      "query": "Cloudflare Workers vs Vercel Edge vs Deno Deploy limits and pricing",
+      "category": "ai-tool-use",
+      "difficulty": "hard",
+      "intent": "Agent comparing edge deployment platforms",
+      "tags": ["edge", "serverless", "comparison"],
+      "time_sensitive": true
+    },
+    {
+      "id": "ait-hard-004",
+      "query": "Vector database benchmarks 2024 Pinecone vs Weaviate vs Qdrant",
+      "category": "ai-tool-use",
+      "difficulty": "hard",
+      "intent": "Agent selecting vector store for production",
+      "tags": ["vector", "database", "benchmarks"],
+      "time_sensitive": true
+    },
+    {
+      "id": "ait-hard-005",
+      "query": "Implement rate limiting with Redis sliding window algorithm",
+      "category": "ai-tool-use",
+      "difficulty": "hard",
+      "intent": "Agent implementing specific algorithm pattern",
+      "tags": ["redis", "algorithms", "ratelimit"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-hard-006",
+      "query": "OAuth 2.0 PKCE flow implementation for mobile apps security considerations",
+      "category": "ai-tool-use",
+      "difficulty": "hard",
+      "intent": "Agent implementing secure auth with full context",
+      "tags": ["oauth", "security", "mobile"],
+      "time_sensitive": false
+    },
+    {
+      "id": "ait-hard-007",
+      "query": "Prisma vs Drizzle vs TypeORM for serverless PostgreSQL",
+      "category": "ai-tool-use",
+      "difficulty": "hard",
+      "intent": "Agent selecting ORM with specific requirements",
+      "tags": ["orm", "database", "serverless"],
+      "time_sensitive": true
+    }
+  ]
+}

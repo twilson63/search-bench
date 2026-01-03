@@ -1,0 +1,187 @@
+{
+  "name": "technical",
+  "description": "Technical and programming queries for developers",
+  "version": "1.0",
+  "challenges": [
+    {
+      "id": "tech-easy-001",
+      "query": "git undo last commit",
+      "category": "technical",
+      "difficulty": "easy",
+      "intent": "Common git operation",
+      "tags": ["git", "version-control"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-easy-002",
+      "query": "javascript array map method syntax",
+      "category": "technical",
+      "difficulty": "easy",
+      "intent": "Basic language syntax lookup",
+      "tags": ["javascript", "arrays"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-easy-003",
+      "query": "python list comprehension examples",
+      "category": "technical",
+      "difficulty": "easy",
+      "intent": "Language feature with examples",
+      "tags": ["python", "syntax"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-easy-004",
+      "query": "how to center a div css",
+      "category": "technical",
+      "difficulty": "easy",
+      "intent": "Classic CSS layout question",
+      "tags": ["css", "layout"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-easy-005",
+      "query": "SQL JOIN types explained",
+      "category": "technical",
+      "difficulty": "easy",
+      "intent": "Database concept explanation",
+      "tags": ["sql", "database"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-med-001",
+      "query": "react useEffect cleanup function memory leak",
+      "category": "technical",
+      "difficulty": "medium",
+      "intent": "Framework-specific pattern with version considerations",
+      "tags": ["react", "hooks", "memory"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-med-002",
+      "query": "typescript generics with constraints example",
+      "category": "technical",
+      "difficulty": "medium",
+      "intent": "Advanced language feature",
+      "tags": ["typescript", "generics"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-med-003",
+      "query": "docker compose volumes vs bind mounts difference",
+      "category": "technical",
+      "difficulty": "medium",
+      "intent": "Infrastructure concept comparison",
+      "tags": ["docker", "containers"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-med-004",
+      "query": "kubernetes pod vs deployment vs service",
+      "category": "technical",
+      "difficulty": "medium",
+      "intent": "Orchestration concepts comparison",
+      "tags": ["kubernetes", "devops"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-med-005",
+      "query": "postgresql indexing strategies for large tables",
+      "category": "technical",
+      "difficulty": "medium",
+      "intent": "Database optimization techniques",
+      "tags": ["postgresql", "database", "performance"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-med-006",
+      "query": "nginx reverse proxy configuration example",
+      "category": "technical",
+      "difficulty": "medium",
+      "intent": "Server configuration with examples",
+      "tags": ["nginx", "devops", "proxy"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-med-007",
+      "query": "rust ownership and borrowing explained",
+      "category": "technical",
+      "difficulty": "medium",
+      "intent": "Core language concept explanation",
+      "tags": ["rust", "memory"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-hard-001",
+      "query": "RSC React Server Components hydration mismatch error",
+      "category": "technical",
+      "difficulty": "hard",
+      "intent": "Cutting-edge framework debugging",
+      "tags": ["react", "rsc", "debugging"],
+      "time_sensitive": true
+    },
+    {
+      "id": "tech-hard-002",
+      "query": "bun vs node vs deno performance comparison 2024",
+      "category": "technical",
+      "difficulty": "hard",
+      "intent": "Multi-runtime benchmark comparison",
+      "tags": ["bun", "node", "deno", "performance"],
+      "time_sensitive": true
+    },
+    {
+      "id": "tech-hard-003",
+      "query": "WASM garbage collection proposal implementation status",
+      "category": "technical",
+      "difficulty": "hard",
+      "intent": "Specification implementation tracking",
+      "tags": ["webassembly", "gc", "standards"],
+      "time_sensitive": true
+    },
+    {
+      "id": "tech-hard-004",
+      "query": "eBPF for kubernetes network policy performance",
+      "category": "technical",
+      "difficulty": "hard",
+      "intent": "Advanced infrastructure technology",
+      "tags": ["ebpf", "kubernetes", "networking"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-hard-005",
+      "query": "SQLite WAL mode vs journal mode trade-offs",
+      "category": "technical",
+      "difficulty": "hard",
+      "intent": "Deep database internals",
+      "tags": ["sqlite", "database", "internals"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-hard-006",
+      "query": "TCP BBR congestion control algorithm explained",
+      "category": "technical",
+      "difficulty": "hard",
+      "intent": "Low-level networking concept",
+      "tags": ["networking", "tcp", "algorithms"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-hard-007",
+      "query": "QUIC vs HTTP/2 vs HTTP/3 connection establishment",
+      "category": "technical",
+      "difficulty": "hard",
+      "intent": "Protocol comparison with implementation details",
+      "tags": ["protocols", "http", "quic"],
+      "time_sensitive": false
+    },
+    {
+      "id": "tech-hard-008",
+      "query": "Zig comptime vs Rust const generics capabilities",
+      "category": "technical",
+      "difficulty": "hard",
+      "intent": "Cross-language feature comparison",
+      "tags": ["zig", "rust", "metaprogramming"],
+      "time_sensitive": false
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "name": "factual",
+  "description": "Factual knowledge and general information queries",
+  "version": "1.0",
+  "challenges": [
+    {
+      "id": "fact-easy-001",
+      "query": "What is the capital of Australia?",
+      "category": "factual",
+      "difficulty": "easy",
+      "intent": "Find a single, unambiguous factual answer",
+      "tags": ["geography", "capitals"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-easy-002",
+      "query": "How many planets are in our solar system?",
+      "category": "factual",
+      "difficulty": "easy",
+      "intent": "Basic astronomical fact",
+      "tags": ["astronomy", "science"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-easy-003",
+      "query": "What year did World War II end?",
+      "category": "factual",
+      "difficulty": "easy",
+      "intent": "Historical date lookup",
+      "tags": ["history", "war"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-easy-004",
+      "query": "What is the chemical symbol for gold?",
+      "category": "factual",
+      "difficulty": "easy",
+      "intent": "Basic chemistry fact",
+      "tags": ["chemistry", "elements"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-easy-005",
+      "query": "Who wrote Romeo and Juliet?",
+      "category": "factual",
+      "difficulty": "easy",
+      "intent": "Literary attribution",
+      "tags": ["literature", "author"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-easy-006",
+      "query": "What is the largest ocean on Earth?",
+      "category": "factual",
+      "difficulty": "easy",
+      "intent": "Geographic fact",
+      "tags": ["geography", "oceans"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-med-001",
+      "query": "What is the population of Tokyo?",
+      "category": "factual",
+      "difficulty": "medium",
+      "intent": "Population lookup with scope ambiguity (city vs metro)",
+      "tags": ["demographics", "cities"],
+      "time_sensitive": true
+    },
+    {
+      "id": "fact-med-002",
+      "query": "What are the primary causes of the French Revolution?",
+      "category": "factual",
+      "difficulty": "medium",
+      "intent": "Multi-factor historical explanation",
+      "tags": ["history", "causes"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-med-003",
+      "query": "How does photosynthesis work?",
+      "category": "factual",
+      "difficulty": "medium",
+      "intent": "Process explanation requiring synthesis",
+      "tags": ["biology", "science"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-med-004",
+      "query": "What countries border Switzerland?",
+      "category": "factual",
+      "difficulty": "medium",
+      "intent": "Multiple correct answers needed",
+      "tags": ["geography", "borders"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-med-005",
+      "query": "What is the GDP of Germany?",
+      "category": "factual",
+      "difficulty": "medium",
+      "intent": "Economic data with currency and year considerations",
+      "tags": ["economics", "gdp"],
+      "time_sensitive": true
+    },
+    {
+      "id": "fact-med-006",
+      "query": "Who are the members of the G7?",
+      "category": "factual",
+      "difficulty": "medium",
+      "intent": "List of countries in international organization",
+      "tags": ["politics", "international"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-hard-001",
+      "query": "Who was US President when the Berlin Wall fell?",
+      "category": "factual",
+      "difficulty": "hard",
+      "intent": "Multi-hop reasoning: event date + president at time",
+      "tags": ["history", "politics"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-hard-002",
+      "query": "What is the second largest moon of Saturn by diameter?",
+      "category": "factual",
+      "difficulty": "hard",
+      "intent": "Ordered ranking of celestial bodies",
+      "tags": ["astronomy", "moons"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-hard-003",
+      "query": "Which Nobel laureate discovered the structure of DNA and later became controversial for their views?",
+      "category": "factual",
+      "difficulty": "hard",
+      "intent": "Multi-criteria person identification",
+      "tags": ["science", "nobel", "controversy"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-hard-004",
+      "query": "What percentage of Earth's water is freshwater and available for human use?",
+      "category": "factual",
+      "difficulty": "hard",
+      "intent": "Precise statistic with multiple qualifications",
+      "tags": ["environment", "water"],
+      "time_sensitive": false
+    },
+    {
+      "id": "fact-hard-005",
+      "query": "Name all countries that have both a Mediterranean coastline and are EU members",
+      "category": "factual",
+      "difficulty": "hard",
+      "intent": "Intersection of two geographic/political criteria",
+      "tags": ["geography", "eu", "mediterranean"],
+      "time_sensitive": true
+    },
+    {
+      "id": "fact-hard-006",
+      "query": "What was the inflation rate in Argentina in 2023?",
+      "category": "factual",
+      "difficulty": "hard",
+      "intent": "Specific economic data for a specific year",
+      "tags": ["economics", "inflation"],
+      "time_sensitive": false
+    }
+  ]
+}

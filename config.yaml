@@ -1,0 +1,67 @@
+# search-bench configuration
+version: "1.0"
+
+# LLM Judge settings (uses Vercel AI SDK)
+judge:
+  provider: "openrouter"    # openai | anthropic | google | openrouter
+  model: "openai/gpt-4o"    # OpenRouter model ID
+  temperature: 0.1
+
+# Providers to benchmark (API keys in .env)
+providers:
+  tavily:
+    enabled: false
+    rate_limit: 5
+    options:
+      search_depth: "advanced"
+      max_results: 10
+  
+  serper:
+    enabled: false
+    rate_limit: 5
+    options:
+      num: 10
+  
+  brave:
+    enabled: true
+    rate_limit: 1             # free tier: 1 req/sec
+    options:
+      count: 10
+  
+  exa:
+    enabled: true
+    rate_limit: 5
+    options:
+      type: "auto"
+      num_results: 10
+  
+  serpapi:
+    enabled: true
+    rate_limit: 3
+    options:
+      num: 10
+  
+  bing:
+    enabled: false
+    rate_limit: 5
+    options:
+      count: 10
+
+# Benchmark settings
+benchmark:
+  provider_concurrency: 3     # How many providers to benchmark in parallel
+  challenge_concurrency: 3    # Fallback if provider has no rate_limit set
+  judge_concurrency: 5        # How many LLM judge calls in parallel
+  timeout_ms: 30000
+  retries: 1
+  challenge_sets:
+    - "factual"
+    - "recent-events"
+    - "technical"
+    - "ai-tool-use"
+
+# Output
+output:
+  directory: "./results"
+  include_raw_responses: false
+  flag_for_review_threshold: 70  # Flag scores below this for human review
